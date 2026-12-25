@@ -1,0 +1,14 @@
+{
+  "id": "chat-handoff",
+  "name": "当前对话一键交接",
+  "version": "1.2.0",
+  "description": "在上下文用量旁显示交接阶段和流程进度，并提供全部历史记录列表。",
+  "engines": {
+    "codexpp": 1
+  },
+  "renderer": "main.js",
+  "backend": {
+    "script": "backend.mjs"
+  },
+  "repository": "luolingtong0730-sudo/codexpp-chat-handoff"
+}
